@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap');
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-dark: #0f1117;
+    --bg-panel: #1a1d27;
+    --bg-card: #21253a;
+    --bg-card-hover: #262b41;
+    --bg-input: #2a2f46;
+
+    --border: #2e3350;
+    --border-subtle: #252940;
+
+    --text-primary: #e8eaf6;
+    --text-secondary: #8b91b5;
+    --text-muted: #565d82;
+
+    --accent-amber: #f59e0b;
+    --accent-pink: #ec4899;
+    --accent-violet: #7c3aed;
+    --accent-emerald: #059669;
+    --accent-blue: #3b82f6;
+
+    --stage-applying-bg: rgba(245, 158, 11, 0.12);
+    --stage-applying-text: #fbbf24;
+    --stage-applying-border: rgba(245, 158, 11, 0.3);
+
+    --stage-screening-bg: rgba(236, 72, 153, 0.12);
+    --stage-screening-text: #f472b6;
+    --stage-screening-border: rgba(236, 72, 153, 0.3);
+
+    --stage-interview-bg: rgba(124, 58, 237, 0.12);
+    --stage-interview-text: #a78bfa;
+    --stage-interview-border: rgba(124, 58, 237, 0.3);
+
+    --stage-test-bg: rgba(5, 150, 105, 0.12);
+    --stage-test-text: #34d399;
+    --stage-test-border: rgba(5, 150, 105, 0.3);
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-xl: 20px;
+
+    --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.4);
+    --shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.5);
+    --shadow-glow-amber: 0 0 20px rgba(245, 158, 11, 0.15);
+
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --transition: all 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html, body {
+    height: 100%;
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+#root {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: var(--font-body);
+}
+
+input, select, textarea {
+    font-family: var(--font-body);
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-panel);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
